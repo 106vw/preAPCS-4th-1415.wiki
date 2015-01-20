@@ -1,5 +1,5 @@
 Encapsulation can be used to set fields in a class private, and using these fields with public methods. These fields cannot be used outside the class and are "hidden" from the class. Encapsulation also acts like a protective barrier that keeps the code from being accessed by "outside code", that is not declared in its own class. With this, Encapsulation can have the benefit of being able to modify your code without breaking it when others use your code.
-
+Example:
 public class Encapsulation {
 
 private String food;
