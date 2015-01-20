@@ -1,12 +1,16 @@
 public class Account{
 
 private int password;
+
 private String username;
+
 private String profilepic;
 
 public Account ( int password, String username, String profilepic) {
    this.password = password;
+
    this.username = username;
+
    this.profilepic = profilepic;
 }
 public int getPassword() {
