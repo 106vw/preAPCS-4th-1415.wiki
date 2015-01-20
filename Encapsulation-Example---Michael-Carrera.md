@@ -1,28 +1,28 @@
 public class Account{
 
-private int password;
+  private int password;
 
-private String username;
+  private String username;
 
-private String profilepic;
+  private String profilepic;
 
-public Account ( int password, String username, String profilepic) {
+ public Account ( int password, String username, String profilepic) {
 
-   this.password = password;
+    this.password = password;
 
-   this.username = username;
+    this.username = username;
 
-   this.profilepic = profilepic;
+    this.profilepic = profilepic;
 }
 
-public int getPassword() {
+ public int getPassword() {
 
-  return password;
+   return password;
 }
 
-public void setPassword(int password){
+ public void setPassword(int password){
 
-this.password = password;
+ this.password = password;
 
 }
 
