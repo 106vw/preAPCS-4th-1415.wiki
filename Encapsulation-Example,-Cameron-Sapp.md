@@ -1,0 +1,1 @@
+Encapsulation is a fundamental concept of Object Oriented Programming in which all elements of a class are entirely self-contained. It is used to chunk sections of code, so that it is possible to easily modify objects of a class without editing that class itself. It also prevents a class's variables from being accessed randomly by other classes.
