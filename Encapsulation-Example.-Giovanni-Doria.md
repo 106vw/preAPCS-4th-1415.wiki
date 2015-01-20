@@ -47,3 +47,5 @@ cost = showcost;
     }
 
 }
+
+Website of Encapsulation: http://www.tutorialspoint.com/java/java_encapsulation.htm
