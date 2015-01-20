@@ -18,6 +18,7 @@ public class Account{
  public int getPassword() {
 
    return password;
+
 }
 
  public void setPassword(int password){
