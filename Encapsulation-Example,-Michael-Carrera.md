@@ -1,6 +1,6 @@
 Encapsulation is way of making certain function or methods private so the only apply to certain classes.
 
-
+_HoobaDooba_
 
 
 EX:
