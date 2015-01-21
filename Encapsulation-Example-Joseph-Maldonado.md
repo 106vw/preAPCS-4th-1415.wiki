@@ -5,7 +5,7 @@ c)To Protect Your Code
 But The Baseline Of The Concept Of Encapsulation Is To Make Your Program More Easy To Read,Add,Or Take Away From, For People Who Have Permission To Do So. 
 For Example:
 Here Is A Program With Encapsulation:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 ToolBox:
 
 public class Encapsulation{
@@ -32,8 +32,6 @@ public class Encapsulation{
    }
 }
 This Encapsulation leads to your Main looking like this:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Main:
 
 public class RunEncapsulation{
 
@@ -47,7 +45,7 @@ public class RunEncapsulation{
 }
 
 Instead of looking like this:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 Different Main Thing:
 import java.util.*;
 public class NotEncap{
@@ -70,5 +68,5 @@ System.out.println("Fine.");
 if(Decision.equalsIgnoreCase("Yes"){
 System.out.println("Age: "+Age+"  Name: "+Name+"  ID: "+idNum+" ");
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 You can see how much more code is being seen and exposed.
