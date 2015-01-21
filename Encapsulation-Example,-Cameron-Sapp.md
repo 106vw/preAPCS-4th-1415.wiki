@@ -2,27 +2,27 @@ Encapsulation is a fundamental concept of Object Oriented Programming in which a
 
 Example:  
 
-public class Player {
-    private String name;
-    private int health;
-    private int attack;
+    public class Player {
+        private String name;
+        private int health;
+        private int attack;
 
-    public String getName() {
-        return name;
+        public String getName() {
+            return name;
+        }
+        public int getHealth() {
+            return health;
+        }
+        public int getAttack() {
+            return attack;
+        }
+        public void setName(String newname) {
+            name = newname;
+        }
+        public void setHealth(int newhealth) {
+            health = newhealth;
+        }
+        public void setAttack(int newattack) {
+            attack = newattack;
+        }
     }
-    public int getHealth() {
-        return health;
-    }
-    public int getAttack() {
-        return attack;
-    }
-    public void setName(String newname) {
-        name = newname;
-    }
-    public void setHealth(int newhealth) {
-        health = newhealth;
-    }
-    public void setAttack(int newattack) {
-        attack = newattack;
-    }
-}
