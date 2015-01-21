@@ -48,4 +48,9 @@ cost = showcost;
 
 }
 
+Calling:
+
+public class callEncapsulation{
+
+
 Resource : http://www.tutorialspoint.com/java/java_encapsulation.htm
