@@ -3,6 +3,7 @@ Encapsulation is way of making certain function or methods private so the only a
 
 
 
+EX:
 
 public class Account{
 
