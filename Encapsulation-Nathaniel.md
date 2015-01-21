@@ -1,18 +1,1 @@
-Making a variable private then using a method to make it public
-
-public class Encapsulation{
-    private string name;
-    private int health;
-
-    public int getHealth(){
-        return health;
-    }
-    public String getName()
-        return name;
-    }
-    public void setHealth(int rollhealth){
-        health = rollhealth;
-    }
-    public void setName(String newname){
-        name = newname;
-    }
+Making a variable private then using a method to make it public. This helps to make it so the code is nice and simplified. This also gives us a chance to use a action to make a new method that helps keep the private methods to the code.
