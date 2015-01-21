@@ -7,7 +7,7 @@ For Example:
 Here Is A Program With Encapsulation:
 
 ToolBox:
-
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 public class Encapsulation{
    private String StudentName;
    private String idNum;
@@ -31,8 +31,9 @@ public class Encapsulation{
       idNum = newId;
    }
 }
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 This Encapsulation leads to your Main looking like this:
-
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 public class RunEncapsulation{
 
    public static void main(String args[]){
@@ -43,10 +44,11 @@ public class RunEncapsulation{
       System.out.print("Name : " + encap.getName()+ " Age : "+ encap.getAge());
     }
 }
-
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Instead of looking like this:
 
 Different Main Thing:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 import java.util.*;
 public class NotEncap{
 public static void main(String[]args);
@@ -68,5 +70,5 @@ System.out.println("Fine.");
 if(Decision.equalsIgnoreCase("Yes"){
 System.out.println("Age: "+Age+"  Name: "+Name+"  ID: "+idNum+" ");
 }
-
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 You can see how much more code is being seen and exposed.
