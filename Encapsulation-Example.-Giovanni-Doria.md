@@ -50,7 +50,20 @@ cost = showcost;
 
 Calling:
 
-public class callEncapsulation{
+public class callEncapsulation {
 
+      public static void main(String [] args) {
 
-Resource : http://www.tutorialspoint.com/java/java_encapsulation.htm
+          Encapsulation en = new Encapsulation();
+
+          en.showfood(" Pizza ");
+
+          en.showdrink(" Water ");
+
+          en.showcost(" 5 ");
+
+          System.out.println(" Your food is " + en.getfood() + " with a " + en.getdrink() + " that cost $ " + en.getcost());
+
+}
+
+}
