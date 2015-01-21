@@ -1,3 +1,5 @@
+Making a variable private then using a method to make it public
+
 public class Encapsulation{
     private string name;
     private int health;
