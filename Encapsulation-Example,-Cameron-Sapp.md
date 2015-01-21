@@ -26,3 +26,15 @@ Example:
             attack = newattack;
         }
     }
+
+    public class Main {
+        public static void main(String[] args) {
+            Player play = new Player();
+            play.setName("Cameron");
+            play.setHealth(100);
+            play.setAttack(20);
+            System.out.println("Player name: " + play.getName()
+                + "\nHealth: " + play.getHealth()
+                + "\nAttack: " + play.getAttack());
+        }
+    }
