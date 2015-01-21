@@ -1,3 +1,9 @@
+Encapsulation is way of making certain function or methods private so the only apply to certain classes.
+
+
+
+
+
 public class Account{
 
   private int password;
