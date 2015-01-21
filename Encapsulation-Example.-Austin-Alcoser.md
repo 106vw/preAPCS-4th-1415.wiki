@@ -20,7 +20,7 @@ return age
 public String getMiddlename()
 {
 
-get middlename;
+return middlename;
 
 }
 
