@@ -1,7 +1,8 @@
-There Are Two Main Objectives For Encapsulation:
+There Are Three Main Objectives For Encapsulation:
 a)To Hide Complexity.
 b)To Hide Sources of Change.
-But The Baseline Of The Concept Of Encapsulation Is To Make Your Program More Easy To Read,Add,Or Take Away From.
+c)To Protect Your Code
+But The Baseline Of The Concept Of Encapsulation Is To Make Your Program More Easy To Read,Add,Or Take Away From, For People Who Have Permission To Do So. 
 For Example:
 Here Is A Program With Encapsulation:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -37,12 +38,37 @@ Main:
 public class RunEncapsulation{
 
    public static void main(String args[]){
-      EncapTest encap = new EncapTest();
+      Encapsulation encap = new Encapsulation();
       encap.setName("James");
       encap.setAge(20);
       encap.setIdNum("12343ms");
-
-      System.out.print("Name : " + encap.getName()+ 
-                             " Age : "+ encap.getAge());
+      System.out.print("Name : " + encap.getName()+ " Age : "+ encap.getAge());
     }
 }
+
+Instead of looking like this:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Different Main Thing:
+import java.util.*;
+public class NotEncap{
+public static void main(String[]args);
+String Age;
+String Name;
+String idNum;
+Scanner input = new Scanner(System.in);
+System.out.println("What will be your name?");
+Name = input.nextLine();
+System.out.println("How old are you?");
+Age = input.nextLine();
+System.out.println("What is Your id number");
+idNum = input.nextLine();
+System.out.println("Would you like to see your profile?");
+String Decision = input.nextLine();
+if(Decision.equalsIgnoreCase("No"){
+System.out.println("Fine.");
+}
+if(Decision.equalsIgnoreCase("Yes"){
+System.out.println("Age: "+Age+"  Name: "+Name+"  ID: "+idNum+" ");
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+You can see how much more code is being seen and exposed.
