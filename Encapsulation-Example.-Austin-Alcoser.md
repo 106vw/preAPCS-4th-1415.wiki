@@ -1,4 +1,4 @@
-Encapsulation is the process of creating private fields thus hiding their values from outside classes, however they are accessed through public methods within the same class. Through this concept, a class can have full control over what is in its fields.
+Encapsulation is the process of creating private variables thus hiding their values from outside classes, however they are accessed through public methods within the same class. Through this concept, a class can have full control over what is in its variables.
 
 Example:
 
