@@ -1,1 +1,1 @@
-hi
+Encapsulation - to avoid name conflicts.
